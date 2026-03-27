@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova Pixel | Personal Page</title>
+    <meta
+      name="description"
+      content="Nova Pixel 的像素風個人自我介紹網站，支援繁體中文與英文切換。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Noto+Sans+TC:wght@400;500;700&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="pixel-noise"></div>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#hero">NP_01</a>
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav" id="siteNav">
+          <a href="#about" data-i18n="nav.about">關於我</a>
+          <a href="#works" data-i18n="nav.works">成果</a>
+          <a href="#interests" data-i18n="nav.interests">興趣</a>
+          <a href="#contact" data-i18n="nav.contact">聯絡</a>
+        </nav>
+        <div class="controls">
+          <button id="langToggle" class="pixel-btn" type="button">EN</button>
+          <button id="themeToggle" class="pixel-btn" type="button" data-i18n="theme.toggle">
+            淺色模式
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section id="hero" class="hero panel">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="hero.eyebrow">玩家一號已登入</p>
+            <h1 data-i18n="hero.name">林星躍 Nova Pixel</h1>
+            <p class="hero-tagline" data-i18n="hero.tagline">
+              像素世界裡的全端冒險者，熱愛打造有速度感、故事感與互動感的數位體驗。
+            </p>
+            <div class="hero-actions">
+              <a class="pixel-btn accent" href="#works" data-i18n="hero.ctaPrimary">查看成果</a>
+              <a class="pixel-btn" href="#contact" data-i18n="hero.ctaSecondary">聯絡我</a>
+            </div>
+            <ul class="hero-stats">
+              <li>
+                <strong>06+</strong>
+                <span data-i18n="hero.statA">年創作經驗</span>
+              </li>
+              <li>
+                <strong>24</strong>
+                <span data-i18n="hero.statB">個完成專案</span>
+              </li>
+              <li>
+                <strong>∞</strong>
+                <span data-i18n="hero.statC">個奇怪點子</span>
+              </li>
+            </ul>
+          </div>
+          <div class="hero-art">
+            <div class="avatar-card">
+              <div class="avatar-screen">
+                <div class="avatar-face">
+                  <span class="eye left"></span>
+                  <span class="eye right"></span>
+                  <span class="mouth"></span>
+                </div>
+              </div>
+              <div class="floating-badges">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+                <span>PIXEL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="section panel">
+          <div class="section-head">
+            <p class="section-kicker">01</p>
+            <h2 data-i18n="about.title">關於我</h2>
+          </div>
+          <div class="about-grid">
+            <article class="card">
+              <h3 data-i18n="about.card1Title">角色設定</h3>
+              <p data-i18n="about.card1Body">
+                我是虛構創作者 Nova Pixel，白天設計介面、夜晚調校動畫節奏，專長是把複雜資訊變成直覺又有趣的互動流程。
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="about.card2Title">技能樹</h3>
+              <p data-i18n="about.card2Body">
+                擅長前端開發、品牌視覺、動態設計與敘事型網頁。喜歡把使用者旅程當成遊戲關卡逐步推進。
+              </p>
+            </article>
+            <article class="card wide">
+              <h3 data-i18n="about.card3Title">工作信條</h3>
+              <p data-i18n="about.card3Body">
+                好設計不是堆砌效果，而是讓每個細節都帶著目的前進。我重視節奏、反饋與情緒，讓產品看起來有生命。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="works" class="section panel">
+          <div class="section-head">
+            <p class="section-kicker">02</p>
+            <h2 data-i18n="works.title">成果</h2>
+          </div>
+          <div class="works-grid">
+            <article class="project-card">
+              <span class="project-label">A-01</span>
+              <h3 data-i18n="works.item1Title">Arcade Shop 改版計畫</h3>
+              <p data-i18n="works.item1Body">
+                為潮流電商打造像遊戲主機介面的品牌網站，提升停留時間 38%，並建立可重用的設計模組。
+              </p>
+            </article>
+            <article class="project-card">
+              <span class="project-label">B-14</span>
+              <h3 data-i18n="works.item2Title">Museo Quest 展覽互動頁</h3>
+              <p data-i18n="works.item2Body">
+                結合視差、音效提示與任務式導覽，讓線上展覽更像一場探索旅程，活動轉換率提升 27%。
+              </p>
+            </article>
+            <article class="project-card">
+              <span class="project-label">C-22</span>
+              <h3 data-i18n="works.item3Title">Indie Dev 個人品牌包裝</h3>
+              <p data-i18n="works.item3Body">
+                從視覺識別、作品集到社群模板整體規劃，協助獨立開發者建立鮮明且一致的線上形象。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="interests" class="section panel">
+          <div class="section-head">
+            <p class="section-kicker">03</p>
+            <h2 data-i18n="interests.title">興趣</h2>
+          </div>
+          <div class="interest-list">
+            <article class="interest-chip">
+              <strong>01</strong>
+              <span data-i18n="interests.item1">蒐集復古掌機與像素美術設定集</span>
+            </article>
+            <article class="interest-chip">
+              <strong>02</strong>
+              <span data-i18n="interests.item2">為日常靈感製作 lo-fi 與 chiptune 播放清單</span>
+            </article>
+            <article class="interest-chip">
+              <strong>03</strong>
+              <span data-i18n="interests.item3">參加 Game Jam，練習在限制內快速創作</span>
+            </article>
+            <article class="interest-chip">
+              <strong>04</strong>
+              <span data-i18n="interests.item4">把旅行照片重新繪製成像素場景</span>
+            </article>
+          </div>
+        </section>
+
+        <section id="contact" class="section panel contact-panel">
+          <div class="section-head">
+            <p class="section-kicker">04</p>
+            <h2 data-i18n="contact.title">聯絡方式</h2>
+          </div>
+          <p class="contact-copy" data-i18n="contact.body">
+            如果你想一起做點新鮮、有節奏感又帶點遊戲魂的專案，歡迎發訊息給我。
+          </p>
+          <div class="contact-grid">
+            <a href="mailto:nova.pixel@example.com" class="contact-card">
+              <span>EMAIL</span>
+              <strong>nova.pixel@example.com</strong>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" class="contact-card">
+              <span>INSTAGRAM</span>
+              <strong>@nova.pixel</strong>
+            </a>
+            <a href="https://www.behance.net/" target="_blank" rel="noreferrer" class="contact-card">
+              <span>BEHANCE</span>
+              <strong>behance.net/novapixel</strong>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="contact-card">
+              <span>LINKEDIN</span>
+              <strong>linkedin.com/in/nova-pixel</strong>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
